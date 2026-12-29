@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 HowOneAI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Third-Party Font Licenses
+
+1. Bitstream Charter (`textbook-cards/templates/fonts/Charter-*.otf`)
+   (c) Copyright 1989-1992, Bitstream Inc., Cambridge, MA.
+   You are hereby granted permission under all Bitstream propriety rights to
+   use, copy, modify, sublicense, sell, and redistribute the 4 Bitstream
+   Charter (r) Type 1 outline fonts for any purpose and without restriction;
+   provided, that this notice is left intact on all copies of such fonts and
+   that Bitstream's trademark is acknowledged as shown below on all unmodified
+   copies of the 4 Charter Type 1 fonts. BITSTREAM CHARTER is a registered
+   trademark of Bitstream Inc.
+
+2. DM Sans (`textbook-cards/templates/fonts/DMSans[opsz,wght].ttf`)
+   Copyright 2014 The DM Sans Project Authors
+   (https://github.com/googlefonts/dm-fonts).
+   Licensed under the SIL Open Font License, Version 1.1
+   (https://scripts.sil.org/OFL).
